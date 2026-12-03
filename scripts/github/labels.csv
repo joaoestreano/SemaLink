@@ -1,0 +1,19 @@
+﻿name,color,description
+type: epic,7057ff,Épico principal
+type: feature,1d76db,Nova funcionalidade
+type: task,0e8a16,Tarefa técnica
+type: bug,d73a4a,Correção de defeito
+type: documentation,0075ca,Documentação
+priority: P0,b60205,Crítica para o MVP
+priority: P1,d93f0b,Alta
+priority: P2,fbca04,Média
+priority: P3,c5def5,Baixa
+area: firmware,5319e7,Firmware embarcado
+area: protocol,1f6feb,Protocolo e comunicação
+area: backend,0052cc,Backend
+area: simulator,bfd4f2,Simulador
+area: frontend,c2e0c6,Frontend
+area: security,e4e669,Segurança
+area: qa,d4c5f9,Qualidade e testes
+area: devops,ededed,DevOps
+status: triage,ededed,Aguardando triagem

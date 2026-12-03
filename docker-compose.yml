@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: semalink-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: semalink
+      POSTGRES_USER: semalink
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change-me-local-only}
+    ports:
+      - "5432:5432"
+    volumes:
+      - semalink-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U semalink -d semalink"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  semalink-postgres-data:

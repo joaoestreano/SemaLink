@@ -1,0 +1,8 @@
+﻿title,description
+Sprint 0 — Fundação,"Repositório, visão, requisitos e arquitetura"
+Sprint 1 — Firmware,Firmware e máquina de estados local
+Sprint 2 — Protocolo e Backend,"SLP inicial, serial, API e persistência"
+Sprint 3 — Simulador,Controladores virtuais e injeção de falhas
+Sprint 4 — Plataforma,"Frontend, dashboard e monitoramento"
+Sprint 5 — Segurança e Integração,"Segurança, integração e testes"
+Sprint 6 — Entrega MVP,"CI, documentação e release"

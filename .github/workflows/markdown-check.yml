@@ -1,0 +1,23 @@
+name: Documentation checks
+
+on:
+  pull_request:
+    paths:
+      - "**.md"
+      - ".github/workflows/markdown-check.yml"
+  push:
+    branches: [main, develop]
+    paths:
+      - "**.md"
+
+jobs:
+  markdown:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check trailing whitespace
+        run: |
+          if grep -RInE '[[:blank:]]+$' --include='*.md' .; then
+            echo "Trailing whitespace found."
+            exit 1
+          fi
